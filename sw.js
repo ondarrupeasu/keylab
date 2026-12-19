@@ -1,12 +1,16 @@
 /* KeyLab service worker — cache básica para uso offline.
    Sube CACHE cuando cambien los assets para forzar actualización. */
-const CACHE = 'keylab-v16';
+const CACHE = 'keylab-v17';
 const ASSETS = [
   './',
   './index.html',
   './casa-estilo.css?v=15',
-  './styles.css?v=16',
-  './app.js?v=17',
+  './styles.css?v=17',
+  './app.js?v=18',
+  './luz.html',
+  './luz.css?v=1',
+  './luz-calc.js?v=1',
+  './luz.js?v=1',
   './scopes.js?v=12',
   './report.js?v=12',
   './manifest.webmanifest',

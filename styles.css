@@ -110,6 +110,7 @@ body {
   font-weight: 600;
   transition: border-color .15s, background .15s;
 }
+a.btn { text-decoration: none; }
 .btn:hover { border-color: var(--coral); }
 .btn.primary { background: var(--coral); color: #1a1013; border-color: var(--coral); }
 .btn.primary:hover { background: var(--coral-2); }
@@ -390,6 +391,9 @@ canvas#gl {
 }
 
 @media (max-width: 760px) {
+  .topbar { flex-wrap: wrap; gap: 8px 12px; padding: 10px 12px; }
+  .topbar .tag { display: none; }
+  .top-actions { flex-wrap: wrap; gap: 8px; }
   .layout { grid-template-columns: 1fr; }
   .panel { border-right: 0; border-bottom: 1px solid var(--line); }
   canvas#gl { max-height: 46vh; }
