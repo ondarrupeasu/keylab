@@ -1,4 +1,4 @@
-/* KeyLab · Luz pareja — cálculo puro (sin DOM), probado en tests/luz-calc.test.js.
+/* KeyLab · Mapa de luz — cálculo puro (sin DOM), probado en tests/luz-calc.test.js.
  *
  * Idea: dentro de UN fotograma toda la imagen lleva la misma exposición, así que comparar zonas entre sí
  * vale aunque el móvil decida la exposición por su cuenta. Se mide log2(valor / referencia) en luz lineal,

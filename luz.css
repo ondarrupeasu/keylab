@@ -1,4 +1,4 @@
-/* KeyLab · Luz pareja — vista para móvil (tokens de casa-estilo.css) */
+/* KeyLab · Mapa de luz — vista para móvil (tokens de casa-estilo.css) */
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html, body { margin: 0; height: 100%; background: var(--ce-bg); color: var(--ce-text); }

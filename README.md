@@ -24,7 +24,7 @@ key aplicado en tiempo real, con las vistas pedagógicas clave.
 **Siguientes fases (previstas):** despill · imagen de fondo + light wrap · garbage matte · scopes (FreeCut) ·
 cargador de vídeo local + scrub (modo fotograma congelado) · comparar verde vs azul.
 
-## Luz pareja (`luz.html`)
+## Mapa de luz (`luz.html`)
 
 Vista para móvil: dice si un croma está iluminado parejo y dónde falta o sobra luz. Cámara trasera o foto, zona de
 cuatro esquinas, punto de referencia, sensibilidad, congelar y guardar. `luz-calc.js` es el cálculo puro (compara zonas

@@ -10,7 +10,7 @@ const I18N = {
   es: {
     subtitle: 'Laboratorio de croma',
     reset: '↺ Reiniciar',
-    'luz.btn': '¿Luz pareja?',
+    'luz.btn': 'Mapa de luz',
     'help.btn': '? Ayuda',
     'help.title': 'Guía rápida',
     'ex.title': 'Ejemplos de croma',
@@ -95,7 +95,7 @@ const I18N = {
   eu: {
     subtitle: 'Kroma laborategia',
     reset: '↺ Berrabiarazi',
-    'luz.btn': 'Argi uniformea?',
+    'luz.btn': 'Argi-mapa',
     'help.btn': '? Laguntza',
     'help.title': 'Gida azkarra',
     'ex.title': 'Kroma adibideak',
@@ -177,7 +177,7 @@ const I18N = {
   en: {
     subtitle: 'Chroma key lab',
     reset: '↺ Reset',
-    'luz.btn': 'Even light?',
+    'luz.btn': 'Light map',
     'help.btn': '? Help',
     'help.title': 'Quick guide',
     'ex.title': 'Chroma examples',

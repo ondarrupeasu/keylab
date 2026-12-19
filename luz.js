@@ -1,10 +1,10 @@
-/* KeyLab · Luz pareja — cámara, zona, mapa y resultado. El cálculo está en luz-calc.js.
+/* KeyLab · Mapa de luz — cámara, zona, mapa y resultado. El cálculo está en luz-calc.js.
    Todo en el móvil: la imagen nunca sale de aquí salvo que el usuario la guarde o comparta. */
 'use strict';
 
 const I18N = {
   es: {
-    title: 'Luz pareja', 'help.btn': 'Ayuda', close: 'Cerrar',
+    title: 'Mapa de luz', 'help.btn': 'Ayuda', close: 'Cerrar',
     'start.lead': '¿Está el croma iluminado parejo?',
     'start.1': 'Encuadra el croma con la cámara trasera.',
     'start.2': 'Arrastra las cuatro esquinas para marcar la zona que vas a usar.',
@@ -43,7 +43,7 @@ const I18N = {
     ],
   },
   eu: {
-    title: 'Argi uniformea', 'help.btn': 'Laguntza', close: 'Itxi',
+    title: 'Argi-mapa', 'help.btn': 'Laguntza', close: 'Itxi',
     'start.lead': 'Kroma uniforme argiztatuta dago?',
     'start.1': 'Enkoadratu kroma atzeko kamerarekin.',
     'start.2': 'Arrastatu lau izkinak erabiliko duzun eremua markatzeko.',
@@ -82,7 +82,7 @@ const I18N = {
     ],
   },
   en: {
-    title: 'Even light', 'help.btn': 'Help', close: 'Close',
+    title: 'Light map', 'help.btn': 'Help', close: 'Close',
     'start.lead': 'Is the chroma screen evenly lit?',
     'start.1': 'Frame the screen with the rear camera.',
     'start.2': 'Drag the four corners to mark the area you will use.',
